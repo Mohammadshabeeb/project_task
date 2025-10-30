@@ -1,0 +1,91 @@
+.insta-section {
+  background: #f9f9f7;
+  padding: 50px 0;
+  overflow: hidden;
+}
+
+.insta-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin: 0 auto 30px auto;
+  padding: 0 20px;
+}
+
+.insta-header h3 {
+  color: #ff5000;
+  font-weight: 600;
+  font-size: 32px;
+    font-family: 'FieldGothic';
+
+}
+
+.follow-btn {
+  background: transparent;
+  border: 2px solid #ff5000;
+  font-family: 'FieldGothic';
+  color: #ff5000;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.follow-btn:hover {
+  background: #ff5000;
+  color: #fff;
+}
+
+.insta-slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.insta-track {
+  display: flex;
+  gap: 20px;
+  width: calc(250px * 12); 
+  animation: scroll-insta 25s linear infinite;
+}
+
+.insta-item {
+  flex: 0 0 auto;
+  width: 276px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.insta-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+}
+
+@keyframes scroll-insta {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .insta-header h3 {
+    font-size: 18px;
+  }
+  .follow-btn {
+    padding: 8px 18px;
+  }
+  .insta-item {
+    width: 140px;
+  }
+}

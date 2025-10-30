@@ -1,0 +1,162 @@
+.juicy-section {
+  padding: 60px 0;
+  background: transparent;
+}
+
+.juicy-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 95%;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.juicy-left {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+}
+
+.left-img {
+  width: 100%;
+  border-radius: 25px;
+  display: block;
+}
+
+.left-content {
+  position: absolute;
+  top: 15%;
+  left: 8%;
+  color: white;
+}
+
+.trending {
+  display: inline-block;
+  background: #ff5c00;
+  color: #fff;
+    font-family: 'FieldGothic';
+
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 6px 14px;
+  margin-bottom: 12px;
+}
+
+.juicy-title {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+    font-family: 'FieldGothic';
+
+}
+
+/* RIGHT SIDE */
+.juicy-right {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 20px 60px;
+  text-align: center;
+
+}
+
+.product-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-img {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.product-info{
+    flex: 1;
+    text-align: left;
+    width: 100%;
+}
+
+.product-info h3 {
+  font-weight: 600;
+  font-size: 26px;
+  margin-bottom: 8px;
+    font-family: 'FieldGothic';
+    color: #333;
+
+}
+
+.product-desc {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 6px;
+    font-family: 'HarmoniaSansBold';
+
+}
+
+.product-price {
+  font-weight: 300;
+  color: #000;
+  margin-bottom: 15px;
+      font-family: 'FieldGothic';
+
+}
+
+.cart-btn {
+  border: 2px solid #ff5c00;
+  color: #ff5c00;
+  font-weight: 500;
+  padding: 10px 45px;
+  border-radius: 25px;
+  transition: 0.3s;
+  background: transparent;
+  font-family: 'FieldGothic';
+}
+
+.cart-btn:hover {
+  background: #ff5c00;
+  color: #fff;
+}
+
+/* Arrow Button */
+.next-btn {
+  position: absolute;
+  right: 25px;
+  bottom: 50%;
+  border: 1.5px solid #ff5c00;
+  background: transparent;
+  color: #ff5c00;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.next-btn:hover {
+  background: #ff5c00;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .juicy-container {
+   
+    gap: 20px;
+  }
+  .juicy-right {
+    padding: 30px;
+  }
+}

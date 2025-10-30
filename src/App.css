@@ -1,0 +1,72 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  overflow-x: hidden;
+}
+
+@font-face {
+  font-family: 'FieldGothic';
+  src: url('/src/assets/fonts/FieldGothicTEST-No.57.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'FieldGothic';
+  src: url('/src/assets/fonts/FieldGothicTEST-No.52.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'FieldGothic';
+  src: url('/src/assets/fonts/FieldGothicTEST-No.53.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'FieldGothic';
+  src: url('/src/assets/fonts/FieldGothicTEST-No.54.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'FieldGothic';
+    src: url('/src/assets/fonts/FieldGothicTEST-No.55.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'FieldGothic';
+  src: url('/src/assets/fonts/FieldGothicTEST-No.56.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'HarmoniaSansBold';
+  src: url('/src/assets/fonts/Harmonia Sans W01 Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+
+
+.container-fluid{
+  width: 100%;
+}
+
+.container{
+  width: 95%;
+  margin: auto;
+}

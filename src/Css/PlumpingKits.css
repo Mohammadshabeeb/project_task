@@ -1,0 +1,168 @@
+.plump-section {
+  background: transparent;
+  padding: 80px 50px;
+  text-align: center;
+ 
+}
+
+.plump-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+    font-family: 'FieldGothic';
+
+}
+
+.plump-header h2 {
+  font-size: 52px;
+  font-weight: 600;
+  color: #ff5000;
+  margin: 0;
+}
+
+.shop-btn {
+     font-family: 'FieldGothic';
+     font-size: 20px;
+  background: transparent;
+  border: 2px solid #ff5000;
+  color: #ff5000;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+  background: #ff5000;
+  color: #fff;
+}
+
+.plump-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.plump-card {
+  background: #fff;
+  border: 1px solid #ff5000;
+  border-radius: 14px;
+  padding: 30px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.plump-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.discount {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-family: 'FieldGothic';
+
+
+  background: #ff5000;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.product-img{
+    margin: auto;
+}
+
+.product-img img {
+  max-width: 90%;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+}
+
+.product-info h4 {
+  font-size: 19px;
+  font-weight: 600;
+  color: #333;
+  margin: 10px 0 5px;
+    font-family: 'FieldGothic';
+
+}
+
+.product-info .desc {
+  color: #444;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-family: 'HarmoniaSansBold';
+
+
+}
+
+.price {
+  font-weight: 500;
+  font-size: 15px;
+    font-family: 'FieldGothic';
+
+}
+
+.price .new {
+  color: #ff5000;
+  margin-right: 6px;
+}
+
+.price .old {
+  color: #888;
+  text-decoration: line-through;
+}
+
+.color-row {
+  display: flex;
+  justify-content: start;
+  gap: 10px;
+    font-family: 'FieldGothic';
+
+  margin: 10px 0;
+}
+
+.color-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid #ccc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.color-dot:hover {
+  transform: scale(1.2);
+  border-color: #ff5c00;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .plump-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .plump-header h2 {
+    margin-bottom: 20px;
+  }
+  .plump-section{
+    padding: 50px 15px;
+  }
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+
+.plump-grid{
+  grid-template-columns: 1fr 1fr;
+}
+}

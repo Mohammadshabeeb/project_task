@@ -1,0 +1,183 @@
+.footer-section {
+  font-family: "Poppins", sans-serif;
+  background: #fdfaf7;
+  margin: 0;
+  padding: 0;
+}
+
+
+.vip-box {
+  background: #fff;
+  padding: 40px 60px;
+  margin: 0 auto;
+  border-radius: 16px;
+  max-width: 95%;
+  text-align: center;
+  position: relative;
+  gap: 40px;
+  top: 90px;
+  border: 1px solid #ff5000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vip-left h2 {
+  color: #ff5000;
+    font-family: 'FieldGothic';
+text-align: left;
+  font-size: 51px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.vip-left p {
+  color: #ff5000;
+  font-size: 15px;
+  margin-bottom: 25px;
+    font-family: 'HarmoniaSansBold';
+
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex: 1;
+}
+
+.vip-form{
+  flex: 1;
+}
+
+.input-row input {
+  padding: 12px 16px;
+  border-radius: 30px;
+  border: 1.5px solid #ff5000;
+  outline: none;
+  font-size: 15px;
+    font-family: 'HarmoniaSansBold';
+
+  width: 100%;
+}
+
+.signup-btn {
+  background: #ff5000;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 80px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.signup-btn:hover {
+  background: #e33c00;
+}
+
+.policy {
+  font-size: 13px;
+  color: #ff5000;
+  margin-top: 10px;
+    font-family: 'HarmoniaSansBold';
+
+}
+
+.policy a {
+  color: #ff5000;
+  text-decoration: underline;
+    font-family: 'HarmoniaSansBold';
+
+}
+
+/* Footer Main */
+.footer-main {
+  background: #ff5000;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 116px 60px 40px;
+  color: #fff;
+}
+
+.footer-col h4 {
+  
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+    font-family: 'FieldGothic';
+
+}
+
+.footer-col ul {
+    font-family: 'HarmoniaSansBold';
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin: 5px 0;
+}
+
+.footer-col ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  opacity: 1;
+}
+
+.footer-social {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.footer-social a {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  transform: scale(1.1);
+  color: #fbe9e2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .vip-left h2 {
+    font-size: 26px;
+  }
+  .signup-btn {
+    padding: 12px 60px;
+  }
+  .footer-main {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-col {
+    margin-bottom: 20px;
+  }
+
+  .vip-box{
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 10px;
+
+  }
+
+  .vip-left h2{
+    text-align: center;
+  }
+}

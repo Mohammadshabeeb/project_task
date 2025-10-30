@@ -1,0 +1,207 @@
+
+
+.bestplump-section{
+    padding: 40px 0px;
+}
+.plump-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-bottom: 25px;
+  padding-left: 2%;
+    font-family: 'FieldGothic';
+
+}
+
+.plump-title {
+  font-size: 48px;
+  font-weight: 600;
+  color: #ff5000; 
+
+  text-transform: uppercase;
+}
+
+.arrow-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #ff5000;
+  background: transparent;
+  color: #ff5000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.arrow-btn:hover {
+  background: #ff5000;
+  color: #fff;
+}
+
+
+.best-in-plump {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+
+
+  gap: 40px;
+}
+
+.plump-left {
+  position: relative;
+  width: 282px;
+  flex-shrink: 0;
+}
+
+.left-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.shop-all-btn {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: transparent;
+  border: 2px solid #ff5000;
+  color: #fff;
+  background-color: #ff5000;
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 90%;
+}
+
+.shop-all-btn:hover {
+  background: #fff;
+  color: #ff5000;
+}
+
+.plump-right {
+  flex: 1;
+  max-width: 1000px;
+}
+
+
+.product-card {
+  border: 1.5px solid #ff5000;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+ 
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.product-img {
+  width: 100%;
+  height: 342px;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+.plump-right h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 15px;
+  color: #333333;
+  text-transform: uppercase;
+    font-family: 'FieldGothic';
+
+}
+
+.plump-right .desc {
+  color: #333;
+  font-size: 14px;
+    font-family: 'HarmoniaSansBold';
+
+  margin: 6px 0;
+}
+
+.plump-right .price {
+        font-family: 'FieldGothic';
+  font-weight: 400;
+  color: #000;
+}
+.color-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+    font-family: 'FieldGothic';
+
+}
+
+.color-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  display: inline-block;
+    font-family: 'FieldGothic';
+
+}
+
+.color-extra {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ff5000;
+  top: 45%;
+}
+
+@media screen and (min-width: 1500px) and (max-width: 2700px) {
+.plump-right {
+    flex: 1;
+    max-width: 74%;
+}
+.plump-left{
+  width: 334px;
+}
+}
+
+@media (max-width: 1024px) {
+  .best-in-plump {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .plump-left {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .plump-right {
+    width: 100%;
+  }
+
+  .plump-title {
+    text-align: center;
+  }
+}
+
+
+@media screen and (max-width:767px) {
+  .plump-title{
+    font-size: 38px;
+  }
+}

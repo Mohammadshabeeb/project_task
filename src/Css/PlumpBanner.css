@@ -1,0 +1,143 @@
+.plump-section-made {
+  background: #f9f9f7;
+  padding: 60px 0;
+  border-radius: 20px;
+}
+
+.plump-container {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  max-width: 95%;
+  margin: auto;
+  background: #fff;
+}
+
+.plump-image {
+  position: relative;
+  width: 50%;
+  overflow: hidden;
+}
+
+.plump-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vertical-bar {
+  position: absolute;
+  right: 0px;
+  top: 0;
+  height: 100%;
+  width: 50px;
+  background: #ff5000;
+  transform: rotate(180deg);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.marquee-text {
+  display: flex;
+  align-items: center;
+  animation: scroll 8s linear infinite;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.marquee-text span {
+  font-size: 22px;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+    font-family: 'FieldGothic';
+
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.plump-content {
+  width: 50%;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.plump-content h2 {
+  color: #ff5000;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 600;
+  margin-bottom: 20px;
+    font-family: 'FieldGothic';
+
+}
+
+.plump-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 30px;
+    font-family: 'HarmoniaSansBold';
+
+}
+
+.discover-btn {
+  background: transparent;
+  border: 2px solid #ff5000;
+  color: #ff5000;
+  font-weight: 500;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: max-content;
+    font-family: 'FieldGothic';
+
+}
+
+.discover-btn:hover {
+  background: #ff5000;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .plump-container {
+    flex-direction: column;
+  }
+
+  .plump-image,
+  .plump-content {
+    width: 100%;
+  }
+
+  .vertical-bar {
+    right: 0;
+    width: 40px;
+  }
+
+  .plump-content h2{
+    font-size: 36px;
+  }
+
+  .plump-content{
+    padding: 20px 20px;
+  }
+}
