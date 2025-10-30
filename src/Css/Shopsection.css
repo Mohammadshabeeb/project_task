@@ -1,4 +1,4 @@
-/* ===== Shop Section ===== */
+
 .shop-section {
   display: flex;
   justify-content: center;
@@ -9,7 +9,6 @@
 
 }
 
-/* ===== Card ===== */
 .shop-card {
     position: relative;
     width: 32%;
@@ -29,12 +28,12 @@ ease;
   border-radius: 20px;
 }
 
-/* ===== Hover Zoom Effect ===== */
+
 .shop-card:hover img {
   transform: scale(1.08);
 }
 
-/* ===== Overlay Text ===== */
+
 .shop-overlay {
   position: absolute;
   top: 20px;
@@ -61,7 +60,7 @@ ease;
   margin-top: 4px;
 }
 
-/* ===== Card Shadow Effect ===== */
+
 .shop-card::after {
   content: "";
   position: absolute;
