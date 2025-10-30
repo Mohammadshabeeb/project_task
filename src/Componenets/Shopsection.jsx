@@ -1,5 +1,5 @@
 import React from "react";
-import "../Css/ShopSection.css";
+import "../Css/Shopsection.css";
 
 import lipImg from "../assets/images/lip.png";
 import faceImg from "../assets/images/face.png";
